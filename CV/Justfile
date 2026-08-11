@@ -1,0 +1,17 @@
+default:
+    @just --list
+
+# Build English CV
+build-en:
+    cd en && uvx --with "rendercv[full]" rendercv render "João_Arthur_Weber_CV.yaml"
+
+# Build Portuguese CV
+build-pt:
+    cd pt && uvx --with "rendercv[full]" rendercv render "João_Arthur_Weber_CV.yaml"
+
+# Build both CVs
+build: build-en build-pt
+
+# Clean rendered outputs
+clean:
+    rm -rf en/rendercv_output pt/rendercv_output

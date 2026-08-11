@@ -1,0 +1,145 @@
+cv:
+  name: Marcos Vinícius Miranda dos Santos
+  location: Canoas, RS
+  email: mvms154@gmail.com
+  phone: "+55 51 98304-1921"
+
+  social_networks:
+    - network: LinkedIn
+      username: marcos-miranda-30759a1a4
+
+  custom_connections:
+    - placeholder: Lattes
+      url: https://lattes.cnpq.br/2566324658152580
+      fontawesome_icon: graduation-cap
+
+  sections:
+    experience:
+      - company: MAB Comércio de Alimentos Ltda. (McDonald's)
+        position: Técnico de Manutenção
+        start_date: 2022-07
+        end_date: present
+        location: RS
+        highlights:
+          - "Execução e acompanhamento de manutenções preventivas e corretivas em equipamentos e sistemas técnicos de restaurantes."
+          - "Planejamento e programação de atividades de manutenção preventiva, contribuindo para a confiabilidade dos equipamentos e continuidade operacional."
+          - "Treinamento e acompanhamento de novos técnicos de manutenção."
+          - "Participação em projetos de melhoria e atividades técnicas nos restaurantes."
+          - "Solicitação e compra de peças de reposição e materiais de manutenção."
+
+      - company: Arcos Dourados Comércio de Alimentos Ltda. (McDonald's)
+        position: Técnico de Manutenção
+        start_date: 2014-12
+        end_date: 2022-02
+        location: RS
+        highlights:
+          - "Execução de manutenções preventivas e corretivas em equipamentos e sistemas técnicos de restaurantes."
+          - "Planejamento e programação de atividades de manutenção preventiva."
+          - "Treinamento e acompanhamento de novos técnicos de manutenção."
+          - "Participação em projetos de melhoria nos restaurantes, identificando oportunidades e implementando soluções técnicas."
+          - "Solicitação e compra de peças de reposição e materiais de manutenção."
+
+      - company: Ortoplus
+        position: Eletrotécnico
+        start_date: 2013-07
+        end_date: 2014-03
+        location: RS
+        highlights:
+          - "Montagem de quadros elétricos e realização de atividades relacionadas a instalações elétricas."
+
+      - company: Transtécnica
+        position: Eletrotécnico
+        start_date: 2012-10
+        end_date: 2013-07
+        location: RS
+        highlights:
+          - "Montagem de quadros elétricos e realização de atividades relacionadas a instalações elétricas."
+
+    education:
+      - institution: Universidade do Vale do Rio dos Sinos (UNISINOS)
+        area: Computação Aplicada
+        degree: Mestrado
+        start_date: 2025-01
+        end_date: present
+        location: São Leopoldo, RS
+
+      - institution: Universidade Feevale
+        area: Ciência da Computação
+        degree: Bacharelado
+        start_date: 2019-01
+        end_date: 2025-01
+        location: Novo Hamburgo, RS
+
+      - institution: SENAI
+        area: Eletroeletrônica
+        degree: Curso Profissionalizante
+        location: RS
+        highlights:
+          - "Carga horária: 1600 horas."
+
+      - institution: Fundação Liberato
+        area: Eletrotécnica
+        degree: Curso Técnico
+        location: Novo Hamburgo, RS
+        highlights:
+          - "Cinco semestres concluídos."
+
+    projects:
+      - name: "Análise de Dados de Vendas de Restaurante"
+        date: 2026
+        summary: "Projeto de análise exploratória de dados utilizando Python, Pandas, SQL e SQLite para investigar indicadores de vendas e desempenho operacional."
+        highlights:
+          - "Organização e exploração de dados utilizando Pandas e Jupyter Notebook."
+          - "Utilização de SQL para agregações, análises temporais, agrupamentos e cálculo de indicadores."
+          - "Análise de faturamento, quantidade de pedidos, desempenho por canal e evolução mensal."
+          - "Utilização de SQLite como banco de dados para consultas analíticas."
+
+      - name: "GPA Smart"
+        summary: "Solução baseada em chatbot para apoio à manutenção de equipamentos em restaurantes."
+        highlights:
+          - "Organização de informações técnicas para auxiliar na identificação e resolução de falhas em equipamentos."
+          - "Desenvolvimento de fluxos de atendimento e consulta de procedimentos de manutenção utilizando Botpress."
+          - "Estruturação de uma base de conhecimento voltada ao suporte técnico de manutenção."
+
+      - name: "Revisão de Escopo – Jogos Digitais e TEA"
+        date: 2025
+        summary: "Pesquisa acadêmica sobre o uso de jogos digitais em contextos educacionais e terapêuticos para pessoas com Transtorno do Espectro Autista."
+        highlights:
+          - "Condução de revisão de escopo seguindo a metodologia do Joanna Briggs Institute (JBI) e as diretrizes PRISMA-ScR."
+          - "Busca sistemática na base Scopus, com triagem de 395 estudos e seleção de 31 estudos para análise."
+          - "Extração e organização de evidências sobre tecnologias, aplicações, plataformas e resultados."
+          - "Investigação do uso de Inteligência Artificial como apoio às etapas de triagem, extração e organização dos dados."
+          - "Apresentação da pesquisa em conferência acadêmica na Universidade Feevale."
+
+    skills:
+      - label: Programação e Dados
+        details: Python; SQL; Java; Pandas; NumPy; Matplotlib
+
+      - label: Análise de Dados
+        details: Limpeza de Dados; Análise Exploratória de Dados (EDA); Visualização de Dados; Análise de Indicadores
+
+      - label: Bancos de Dados
+        details: PostgreSQL; MySQL; SQLite
+
+      - label: Business Intelligence
+        details: Power BI; Power Query; fundamentos de ETL
+
+      - label: Desenvolvimento
+        details: Programação Orientada a Objetos; Estruturas de Dados e Algoritmos; fundamentos de APIs REST; Engenharia de Software
+
+      - label: Ferramentas
+        details: Git; GitHub; Visual Studio Code; IntelliJ IDEA; Jupyter Notebook; Microsoft Excel
+
+      - label: Inteligência Artificial
+        details: Fundamentos de Inteligência Artificial; pesquisa acadêmica em IA
+
+      - label: Idiomas
+        details: Inglês (leitura básica); Espanhol (leitura básica)
+
+design:
+  theme: sb2nov
+  page:
+    top_margin: 1.5cm
+    bottom_margin: 1.5cm
+    left_margin: 1.8cm
+    right_margin: 1.8cm
